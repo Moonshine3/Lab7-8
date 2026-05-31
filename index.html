@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Games Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Board Games Tracker</h1>
+    <nav>
+        <a href="#home">Головна</a>
+        <a href="#games">Каталог ігор</a>
+        <a href="#stats">Статистика</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h2>Застосунок для трекінгу настільних ігор</h2>
+    <p>Каталог улюблених настільних ігор та статистика зіграних партій</p>
+    <button onclick="addGame()">Додати гру</button>
+</section>
+
+<section id="games">
+    <h2>Каталог ігор</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Catan</h3>
+            <p>Жанр: стратегія</p>
+            <p>Рейтинг: ⭐ 9/10</p>
+        </div>
+
+        <div class="card">
+            <h3>Monopoly</h3>
+            <p>Жанр: економічна</p>
+            <p>Рейтинг: ⭐ 7/10</p>
+        </div>
+
+        <div class="card">
+            <h3>Chess</h3>
+            <p>Жанр: логічна</p>
+            <p>Рейтинг: ⭐ 10/10</p>
+        </div>
+    </div>
+</section>
+
+<section id="stats">
+    <h2>Статистика</h2>
+    <p>Кількість зіграних партій:</p>
+    <h3 id="counter">12</h3>
+    <button onclick="increaseCounter()">Зіграно партію</button>
+</section>
+
+<footer>
+    <p>© 2026 Board Games Tracker</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
